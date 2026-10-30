@@ -10,6 +10,21 @@ const NEWS_IMAGE = "/images/news/kazak-university-partnership.jpg";
 const News: React.FC = () => {
   const { t } = useLanguage();
 
+  /* Badges are reused: overlaid on the photo on desktop, in normal flow on
+     mobile so they can never cover the faces of the subjects. */
+  const badges = (
+    <>
+      <span className="inline-flex items-center gap-1.5 px-3 py-1.5 text-[10px] font-semibold tracking-wider uppercase bg-gold-500 text-graphite rounded-md shadow-md">
+        <Newspaper size={12} className="shrink-0" />
+        {t.newsBadge}
+      </span>
+      <span className="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[10px] font-medium tracking-wider uppercase bg-black/60 backdrop-blur-md text-gold-400 rounded-md border border-gold-500/20">
+        <Handshake size={12} className="shrink-0" />
+        {t.newsCategory}
+      </span>
+    </>
+  );
+
   return (
     <section
       id="news"
@@ -58,16 +73,14 @@ const News: React.FC = () => {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-graphite/80 via-graphite/10 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:via-transparent lg:to-graphite/60" />
 
-            <div className="absolute top-4 left-4 flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 text-[10px] font-semibold tracking-wider uppercase bg-gold-500 text-graphite rounded-md shadow-md">
-                <Newspaper size={12} className="shrink-0" />
-                {t.newsBadge}
-              </span>
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[10px] font-medium tracking-wider uppercase bg-black/60 backdrop-blur-md text-gold-400 rounded-md border border-gold-500/20">
-                <Handshake size={12} className="shrink-0" />
-                {t.newsCategory}
-              </span>
+            <div className="absolute top-4 left-4 hidden lg:flex flex-wrap items-center gap-2">
+              {badges}
             </div>
+          </div>
+
+          {/* Badges in flow on mobile/tablet — keeps the photo unobstructed */}
+          <div className="flex lg:hidden flex-wrap items-center gap-2 px-6 pt-6">
+            {badges}
           </div>
 
           {/* Content column */}
