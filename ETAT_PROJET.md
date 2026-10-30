@@ -42,6 +42,18 @@ Dernière mise à jour : 24/08/2026
 - Erreur ESLint corrigée (`Portfolio.tsx` apostrophe non échappée)
 - Lint 0 erreur / build production OK
 
+### Section News (30/10/2026)
+- Nouveau composant `src/components/News.tsx` (section `#news`), inséré entre `Portfolio` et `WhyChoose`
+- Style aligné sur les sections existantes : label doré, titre serif, carte `rounded-2xl` bordée, image + contenu en deux colonnes, animations framer-motion
+- Actualité : partenariat Kazak Mining Hub × Université d'Antananarivo (transfert de technologie, apprentissage pratique et recherche des étudiants/chercheurs sur les sites gérés par Kazak Ltd. et ses partenaires)
+- Image : `public/images/news/kazak-university-partnership.jpg` (fournie par le client)
+- Traductions EN/FR ajoutées dans `types.ts`, `en.ts`, `fr.ts` (`navNews`, `newsLabel`…`newsPortfolioCta`)
+- Lien « News » ajouté au header (desktop + mobile), à la navigation du footer, et section suivie par l'IntersectionObserver
+- Liens réseaux sociaux ajoutés sur les cartes de l'équipe : Dr Tiandray Mandimby (X — https://x.com/tiandray) et Hery Zo Andriamiarana (LinkedIn)
+- Espacement du header ajusté (`lg`/`xl`) pour absorber le 7ᵉ lien de navigation
+- Images échantillons du hero (`sample-crystal.jpg`, `sample-graphite.jpg`) passées en `loading="eager"` : supprime le warning Next.js « detected as the Largest Contentful Paint » en dev
+- Lint 0 erreur / build production OK
+
 ---
 
 ## 🔲 À faire (priorisé)
@@ -77,3 +89,4 @@ Dernière mise à jour : 24/08/2026
 | 30/08/2026 | URL de référence = `https://kazak-mining-hub.com` (domaine réel), futur `.mg` via variable d'env |
 | 24/08/2026 | Partenaires + témoignages supprimés (contenus fictifs) plutôt que remplacés — à recréer avec de vrais contenus clients |
 | 24/08/2026 | Formulaire → WhatsApp en attendant une adresse email pro |
+| 30/10/2026 | Section News ajoutée (partenariat Université d'Antananarivo) + liens sociaux équipe (Mandimby: X, Andriamiarana: LinkedIn) |

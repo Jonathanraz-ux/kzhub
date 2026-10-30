@@ -6,6 +6,7 @@ export const fr: TranslationKeys = {
   navAbout: "À propos",
   navServices: "Services",
   navResources: "Ressources",
+  navNews: "Actualités",
   navContact: "Contact",
   investorPortal: "Contacter nos experts",
 
@@ -103,6 +104,22 @@ export const fr: TranslationKeys = {
   portfolioTitle: "Portefeuille minier",
   portfolioDesc:
     "Une sélection de projets d'exploration et de développement dans les régions minières les plus prometteuses de Madagascar.",
+
+  newsLabel: "Actualités",
+  newsTitle: "Kazak Mining Hub dans l'actualité",
+  newsDesc:
+    "Partenariats, avancées sur le terrain et annonces de Kazak Ltd. et de Kazak Mining Hub.",
+  newsBadge: "Dernière actualité",
+  newsCategory: "Partenariat",
+  newsPartner: "Université d'Antananarivo",
+  newsItemTitle:
+    "Partenariat de transfert de technologie avec l'Université d'Antananarivo",
+  newsItemDesc:
+    "Kazak Mining Hub et l'Université d'Antananarivo se sont associés pour promouvoir le transfert de technologie et offrir aux étudiants et aux chercheurs des opportunités d'apprentissage pratique et de recherche sur les sites miniers gérés par Kazak Ltd. et ses partenaires.",
+  newsImageAlt:
+    "Partenariat de transfert de technologie entre Kazak Mining Hub et l'Université d'Antananarivo",
+  newsCta: "Discuter d'un partenariat",
+  newsPortfolioCta: "Découvrir notre portefeuille minier",
 
   faqLabel: "FAQ",
   faqTitle: "Foire aux questions",

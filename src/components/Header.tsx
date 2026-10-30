@@ -10,6 +10,7 @@ const NAV_ITEMS = [
   { key: "navServices", href: "#services" },
   { key: "navResources", href: "#minerals" },
   { key: "navAbout", href: "#about" },
+  { key: "navNews", href: "#news" },
   { key: "navContact", href: "#contact" },
 ] as const;
 
@@ -48,7 +49,7 @@ const Header: React.FC = () => {
       { rootMargin: "-40% 0px -55% 0px" }
     );
 
-    const ids = ["hero", "services", "minerals", "portfolio", "about", "contact"];
+    const ids = ["hero", "services", "minerals", "portfolio", "news", "about", "contact"];
     ids.forEach((id) => {
       const el = document.getElementById(id);
       if (el) observer.observe(el);
@@ -76,14 +77,14 @@ const Header: React.FC = () => {
           />
         </a>
 
-        <nav className="hidden lg:flex items-center gap-1">
+        <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1">
           {NAV_ITEMS.map((item) => {
             const isActive = activeSection === item.href.replace("#", "");
             return (
               <a
                 key={item.href}
                 href={item.href}
-                className={`relative px-3 py-2 text-sm font-medium rounded-md transition-colors ${
+                className={`relative px-2.5 xl:px-3 py-2 text-sm font-medium rounded-md transition-colors ${
                   isActive
                     ? "text-gold-400"
                     : "text-cream/60 hover:text-cream/90"
@@ -100,7 +101,7 @@ const Header: React.FC = () => {
               </a>
             );
           })}
-          <div className="w-px h-5 bg-white/10 mx-3" />
+          <div className="w-px h-5 bg-white/10 mx-2 xl:mx-3" />
           <button
             onClick={toggle}
             className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-cream/50 border border-white/10 rounded-md hover:border-gold-500/30 hover:text-gold-400 transition-colors"
@@ -111,7 +112,7 @@ const Header: React.FC = () => {
           </button>
           <a
             href="#contact"
-            className="ml-3 px-5 py-2 text-sm font-semibold bg-gold-500 text-graphite rounded-md hover:bg-gold-400 transition-all hover:shadow-lg hover:shadow-gold-500/20"
+            className="ml-2 xl:ml-3 px-4 xl:px-5 py-2 text-sm font-semibold bg-gold-500 text-graphite rounded-md hover:bg-gold-400 transition-all hover:shadow-lg hover:shadow-gold-500/20"
           >
             {locale === "en" ? "Contact Us" : "Nous contacter"}
           </a>

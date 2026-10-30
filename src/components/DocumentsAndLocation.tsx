@@ -15,16 +15,17 @@ import {
   ShieldAlert,
 } from "lucide-react";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
+import type { TranslationKeys } from "@/lib/i18n";
 
 interface DocumentItem {
   id: string;
   imageSrc: string;
   aspectRatio: string;
   icon: React.ElementType;
-  getTitle: (t: any) => string;
-  getDesc: (t: any) => string;
-  getAlt: (t: any) => string;
-  getLabel: (t: any) => string;
+  getTitle: (t: TranslationKeys) => string;
+  getDesc: (t: TranslationKeys) => string;
+  getAlt: (t: TranslationKeys) => string;
+  getLabel: (t: TranslationKeys) => string;
   indexNumber: string;
 }
 

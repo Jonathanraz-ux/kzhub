@@ -108,6 +108,7 @@ const Hero: React.FC = () => {
                   alt={t.heroCard1Title}
                   fill
                   sizes="300px"
+                  loading="eager"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
@@ -151,6 +152,7 @@ const Hero: React.FC = () => {
                   alt={t.heroCard2Title}
                   fill
                   sizes="300px"
+                  loading="eager"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
@@ -305,6 +307,7 @@ const Hero: React.FC = () => {
                 alt={t.heroCard1Title}
                 fill
                 sizes="64px"
+                loading="eager"
                 className="object-cover"
               />
             </div>
@@ -329,6 +332,7 @@ const Hero: React.FC = () => {
                 alt={t.heroCard2Title}
                 fill
                 sizes="64px"
+                loading="eager"
                 className="object-cover"
               />
             </div>

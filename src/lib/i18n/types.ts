@@ -6,6 +6,7 @@ export type TranslationKeys = {
   navAbout: string;
   navServices: string;
   navResources: string;
+  navNews: string;
   navContact: string;
   investorPortal: string;
 
@@ -92,6 +93,18 @@ export type TranslationKeys = {
   portfolioLabel: string;
   portfolioTitle: string;
   portfolioDesc: string;
+
+  newsLabel: string;
+  newsTitle: string;
+  newsDesc: string;
+  newsBadge: string;
+  newsCategory: string;
+  newsPartner: string;
+  newsItemTitle: string;
+  newsItemDesc: string;
+  newsImageAlt: string;
+  newsCta: string;
+  newsPortfolioCta: string;
 
   faqLabel: string;
   faqTitle: string;

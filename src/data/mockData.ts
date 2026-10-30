@@ -21,6 +21,7 @@ export type ExpertTeamMember = {
     en: string;
     fr: string;
   };
+  links?: { type: "x" | "linkedin"; url: string }[];
 };
 
 export const expertTeam: ExpertTeamMember[] = [
@@ -43,6 +44,7 @@ export const expertTeam: ExpertTeamMember[] = [
       en: "Portrait of Dr Tiandray Mandimby, PhD, Mineral Processing & Chemical Expert",
       fr: "Portrait du Dr Tiandray Mandimby, PhD, expert en traitement des minerais et procédés chimiques",
     },
+    links: [{ type: "x", url: "https://x.com/tiandray" }],
   },
   {
     id: 3,
@@ -83,6 +85,12 @@ export const expertTeam: ExpertTeamMember[] = [
       en: "Portrait of Hery Zo ANDRIAMIARANA, CEO & Founder of Kazak Ltd. & Kazak Mining Hub",
       fr: "Portrait de Hery Zo ANDRIAMIARANA, CEO & Founder de Kazak Ltd. & Kazak Mining Hub",
     },
+    links: [
+      {
+        type: "linkedin",
+        url: "https://mg.linkedin.com/in/hery-zo-andriamiarana-9b0204141",
+      },
+    ],
   },
   {
     id: 7,
