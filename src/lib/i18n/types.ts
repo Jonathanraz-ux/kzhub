@@ -94,6 +94,35 @@ export type TranslationKeys = {
   portfolioTitle: string;
   portfolioDesc: string;
 
+  explorationLabel: string;
+  explorationTitle: string;
+  explorationDesc: string;
+  explorationPhoto1Title: string;
+  explorationPhoto1Caption: string;
+  explorationPhoto2Title: string;
+  explorationPhoto2Caption: string;
+  explorationPhoto3Title: string;
+  explorationPhoto3Caption: string;
+
+  specimensLabel: string;
+  specimensTitle: string;
+  specimensDesc: string;
+  specimensImageAlt: string;
+  specimensOrderHint: string;
+  specimensCta: string;
+  specimen1Name: string;
+  specimen1Tag: string;
+  specimen1Desc: string;
+  specimen2Name: string;
+  specimen2Tag: string;
+  specimen2Desc: string;
+  specimen3Name: string;
+  specimen3Tag: string;
+  specimen3Desc: string;
+  specimen4Name: string;
+  specimen4Tag: string;
+  specimen4Desc: string;
+
   newsLabel: string;
   newsTitle: string;
   newsDesc: string;
@@ -105,6 +134,18 @@ export type TranslationKeys = {
   newsImageAlt: string;
   newsCta: string;
   newsPortfolioCta: string;
+
+  newsIntlBadge: string;
+  newsIntlCategory: string;
+  newsIntlCountries: string;
+  newsIntlTitle: string;
+  newsIntlDesc1: string;
+  newsIntlDesc2: string;
+  newsIntlPublication: string;
+  newsIntlSource: string;
+  newsIntlImageAlt: string;
+  newsIntlCopyCta: string;
+  newsIntlCopiedCta: string;
 
   faqLabel: string;
   faqTitle: string;

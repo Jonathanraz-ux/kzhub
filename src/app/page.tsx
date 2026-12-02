@@ -8,6 +8,8 @@ import VideoShowcase from "@/components/VideoShowcase";
 import Services from "@/components/Services";
 import WhyMadagascar from "@/components/WhyMadagascar";
 import Portfolio from "@/components/Portfolio";
+import ExplorationProjects from "@/components/ExplorationProjects";
+import MineralSpecimens from "@/components/MineralSpecimens";
 import News from "@/components/News";
 import WhyChoose from "@/components/WhyChoose";
 import Responsible from "@/components/Responsible";
@@ -32,6 +34,8 @@ export default function Home() {
       <Services />
       <WhyMadagascar />
       <Portfolio />
+      <ExplorationProjects />
+      <MineralSpecimens />
       <News />
       <WhyChoose />
       <Responsible />

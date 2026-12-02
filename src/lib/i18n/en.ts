@@ -105,6 +105,45 @@ export const en: TranslationKeys = {
   portfolioDesc:
     "A curated selection of exploration and development projects across Madagascar's most promising mineral regions.",
 
+  explorationLabel: "Field Operations",
+  explorationTitle: "Exploration Projects",
+  explorationDesc:
+    "On-the-ground views from our active exploration sites in Madagascar, documenting subsurface gallery inspections, shaft excavations and site logistics.",
+  explorationPhoto1Title: "Underground Gallery Inspection",
+  explorationPhoto1Caption:
+    "Field team and geological assessment at the exploration gallery entrance.",
+  explorationPhoto2Title: "Exploration Shaft & Excavation",
+  explorationPhoto2Caption:
+    "Active subsurface access shaft and structural rock profiling.",
+  explorationPhoto3Title: "Site Dewatering & Logistics",
+  explorationPhoto3Caption:
+    "Active pumping equipment and field supplies supporting pit operations.",
+
+  specimensLabel: "Mineral Samples",
+  specimensTitle: "Field Mineral Specimens",
+  specimensDesc:
+    "Raw mineral samples recovered from our Madagascar exploration sites, arranged from top to bottom: Mica, Quartz, Aquamarine and Graphite.",
+  specimensImageAlt:
+    "Mineral specimens from Madagascar ordered top to bottom: Mica, Quartz, Aquamarine and Graphite",
+  specimensOrderHint: "Top to bottom",
+  specimensCta: "Request sample & assay details",
+  specimen1Name: "Mica",
+  specimen1Tag: "Industrial & Electrical",
+  specimen1Desc:
+    "Layered sheet silicate prized for thermal insulation, electronics and industrial composite applications.",
+  specimen2Name: "Quartz",
+  specimen2Tag: "Crystalline Silica",
+  specimen2Desc:
+    "High-purity crystalline quartz specimen formed in pegmatitic veins across Madagascar's metamorphic belts.",
+  specimen3Name: "Aquamarine",
+  specimen3Tag: "Gem-Grade Beryl",
+  specimen3Desc:
+    "Natural blue-green prismatic beryl crystal recovered from pegmatite host formations.",
+  specimen4Name: "Graphite",
+  specimen4Tag: "Battery & Refractory Grade",
+  specimen4Desc:
+    "High-carbon crystalline graphite ore suited for EV battery anodes, metallurgy and advanced refractories.",
+
   newsLabel: "News",
   newsTitle: "Kazak Mining Hub in the News",
   newsDesc:
@@ -120,6 +159,22 @@ export const en: TranslationKeys = {
     "Kazak Mining Hub and University of Antananarivo technology transfer partnership",
   newsCta: "Discuss a partnership",
   newsPortfolioCta: "Explore our mining portfolio",
+
+  newsIntlBadge: "International Institutional Recognition",
+  newsIntlCategory: "Official Publication",
+  newsIntlCountries: "Republic of Türkiye · Madagascar",
+  newsIntlTitle: "Kazak Mining Hub – Türkiye Trade Cooperation",
+  newsIntlDesc1:
+    "Kazak Mining Hub Madagascar was featured in the Republic of Türkiye Ministry of Trade's Foreign Demand Bulletin (Dış Talepler Bülteni), November 2026, under the Mining Sector – Business Cooperation Proposals.",
+  newsIntlDesc2:
+    "The proposal presents Kazak Mining Hub as a potential local strategic partner for Turkish companies exploring mining investment opportunities in Madagascar, providing local business coordination, investment facilitation and regulatory guidance.",
+  newsIntlPublication: "Official publication: November 2026 · Page 127",
+  newsIntlSource:
+    "Source: Republic of Türkiye Ministry of Trade, Foreign Demand Bulletin.",
+  newsIntlImageAlt:
+    "Kazak Mining Hub Madagascar mining operations featured in the Republic of Türkiye Ministry of Trade Foreign Demand Bulletin",
+  newsIntlCopyCta: "Copy institutional description",
+  newsIntlCopiedCta: "Description copied",
 
   faqLabel: "FAQ",
   faqTitle: "Frequently Asked Questions",

@@ -105,6 +105,45 @@ export const fr: TranslationKeys = {
   portfolioDesc:
     "Une sélection de projets d'exploration et de développement dans les régions minières les plus prometteuses de Madagascar.",
 
+  explorationLabel: "Opérations de terrain",
+  explorationTitle: "Projets d'Exploration",
+  explorationDesc:
+    "Aperçus de terrain issus de nos chantiers d'exploration actifs à Madagascar : inspections de galeries souterraines, puits d'excavation et logistique de site.",
+  explorationPhoto1Title: "Inspection de galerie souterraine",
+  explorationPhoto1Caption:
+    "Équipe de terrain et évaluation géologique à l'entrée de la galerie d'exploration.",
+  explorationPhoto2Title: "Puits d'exploration et excavation",
+  explorationPhoto2Caption:
+    "Puits d'accès souterrain actif et profilage structurel de la roche.",
+  explorationPhoto3Title: "Pompage et logistique de chantier",
+  explorationPhoto3Caption:
+    "Équipement de pompage et approvisionnements soutenant les opérations d'excavation.",
+
+  specimensLabel: "Échantillons Minéraux",
+  specimensTitle: "Spécimens Minéraux de Terrain",
+  specimensDesc:
+    "Échantillons bruts prélevés sur nos sites d'exploration à Madagascar, présentés de haut en bas : Mica, Quartz, Aigue-marine et Graphite.",
+  specimensImageAlt:
+    "Spécimens minéraux de Madagascar présentés de haut en bas : Mica, Quartz, Aigue-marine et Graphite",
+  specimensOrderHint: "De haut en bas",
+  specimensCta: "Demander les analyses d'échantillons",
+  specimen1Name: "Mica",
+  specimen1Tag: "Industriel & Électrique",
+  specimen1Desc:
+    "Silicate en feuillets recherché pour l'isolation thermique, l'électronique et les composites industriels.",
+  specimen2Name: "Quartz",
+  specimen2Tag: "Silice Cristalline",
+  specimen2Desc:
+    "Quartz cristallin haute pureté issu des filons pegmatitiques des ceintures métamorphiques de Madagascar.",
+  specimen3Name: "Aigue-marine",
+  specimen3Tag: "Béryl Gemme",
+  specimen3Desc:
+    "Cristal prismatique naturel de béryl bleu-vert extrait des formations pegmatitiques hôtes.",
+  specimen4Name: "Graphite",
+  specimen4Tag: "Grade Batterie & Réfractaire",
+  specimen4Desc:
+    "Minerai de graphite cristallin à haute teneur en carbone adapté aux anodes de batteries VE et aux matériaux réfractaires.",
+
   newsLabel: "Actualités",
   newsTitle: "Kazak Mining Hub dans l'actualité",
   newsDesc:
@@ -120,6 +159,22 @@ export const fr: TranslationKeys = {
     "Partenariat de transfert de technologie entre Kazak Mining Hub et l'Université d'Antananarivo",
   newsCta: "Discuter d'un partenariat",
   newsPortfolioCta: "Découvrir notre portefeuille minier",
+
+  newsIntlBadge: "International Institutional Recognition",
+  newsIntlCategory: "Publication Officielle",
+  newsIntlCountries: "République de Türkiye · Madagascar",
+  newsIntlTitle: "Kazak Mining Hub – Coopération Commerciale avec la Türkiye",
+  newsIntlDesc1:
+    "Kazak Mining Hub Madagascar a été mis en avant dans le Bulletin des Demandes Étrangères (Dış Talepler Bülteni) du Ministère du Commerce de la République de Türkiye, édition de novembre 2026, dans la section Secteur Minier – Propositions de Coopération Commerciale.",
+  newsIntlDesc2:
+    "Cette publication présente Kazak Mining Hub comme un partenaire stratégique local potentiel pour les entreprises turques souhaitant explorer les opportunités d'investissement minier à Madagascar, en assurant la coordination commerciale locale, la facilitation des investissements et l'accompagnement réglementaire.",
+  newsIntlPublication: "Publication officielle : Novembre 2026 · Page 127",
+  newsIntlSource:
+    "Source : Ministère du Commerce de la République de Türkiye, Bulletin des Demandes Étrangères (Dış Talepler Bülteni).",
+  newsIntlImageAlt:
+    "Opérations minières de Kazak Mining Hub Madagascar mises en avant dans le Bulletin des Demandes Étrangères du Ministère du Commerce de la République de Türkiye",
+  newsIntlCopyCta: "Copier la description institutionnelle",
+  newsIntlCopiedCta: "Description copiée",
 
   faqLabel: "FAQ",
   faqTitle: "Foire aux questions",
