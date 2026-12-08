@@ -48,6 +48,10 @@ export const en: TranslationKeys = {
   bioSubtitle: "Kazak Mining Hub is a division of Kazak Ltd., a business development company operating across strategic sectors in Madagascar.",
   bioDesc1: "Operating across strategic sectors—including agriculture, education, technology and mining—Kazak Ltd. connects international investors with high-potential business opportunities in one of Africa's most resource-rich countries.",
   bioDesc2: "Recognizing Madagascar's exceptional mineral wealth, Kazak Mining Hub serves as your trusted local partner. We support investors before, during and after project acquisition to simplify procedures and deliver sustainable, profitable mining investments.",
+  bioLeaderDesc1:
+    "Hery Zo Andriamiarana is the Founder and CEO of Kazak Ltd. and its specialized mining division, Kazak Mining Hub, connecting institutional investors and industrial buyers with verified mineral assets across Madagascar. Combining deep operational expertise in Malagasy mining permitting, cadastre due diligence, and field execution with direct commercial experience in the United States, he bridges local resource potential with international governance and investment standards.",
+  bioLeaderDesc2:
+    "His leadership approach is reinforced by his US executive background, having completed Executive Education on Sustainable Leadership at Rutgers Business School and the Corporate Leaders Program at Darden Business School, for which he was the sole Malagasy citizen selected. Earlier in his entrepreneurial career, in 2017, he was recognized by BMCE Bank of Africa among business owners whose enterprises improve people's lives. Grounded by this international recognition and commitment to sustainable impact, he leads Kazak Mining Hub with a focus on responsible resource development, transparent compliance, and institutional-grade transaction execution.",
   bioFounderTitle: "Executive Board & Leadership",
   bioFounderSub: "Kazak Ltd. & Kazak Mining Hub",
 

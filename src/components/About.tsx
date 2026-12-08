@@ -86,25 +86,37 @@ const About: React.FC = () => {
                 {t.bioSubtitle}
               </p>
 
-              <div className="pt-1">
-                <p className="text-[10px] uppercase tracking-widest text-gold-400 font-bold mb-1">
-                  {t.bioFounderTitle}
+              <div className="pt-1 space-y-3">
+                <div>
+                  <p className="text-[10px] uppercase tracking-widest text-gold-400 font-bold mb-1">
+                    {t.bioFounderTitle}
+                  </p>
+                  <p className="text-lg md:text-xl font-serif font-bold text-cream leading-snug break-words">
+                    Hery Zo ANDRIAMIARANA
+                  </p>
+                  <p className="text-sm md:text-base font-medium text-gold-200/90 leading-snug break-words">
+                    CEO & Founder — Kazak Ltd. & Kazak Mining Hub
+                  </p>
+                </div>
+
+                <p className="text-cream/75 text-sm md:text-base leading-relaxed">
+                  {t.bioLeaderDesc1}
                 </p>
-                <p className="text-lg md:text-xl font-serif font-bold text-cream leading-snug break-words">
-                  Hery Zo ANDRIAMIARANA
-                </p>
-                <p className="text-sm md:text-base font-medium text-gold-200/90 leading-snug break-words">
-                  CEO & Founder — Kazak Ltd. & Kazak Mining Hub
+
+                <p className="text-cream/75 text-sm md:text-base leading-relaxed">
+                  {t.bioLeaderDesc2}
                 </p>
               </div>
 
-              <p className="text-cream/70 text-sm md:text-base leading-relaxed">
-                {t.bioDesc1}
-              </p>
+              <div className="pt-4 border-t border-white/10 space-y-3">
+                <p className="text-cream/65 text-sm md:text-base leading-relaxed">
+                  {t.bioDesc1}
+                </p>
 
-              <p className="text-cream/70 text-sm md:text-base leading-relaxed">
-                {t.bioDesc2}
-              </p>
+                <p className="text-cream/65 text-sm md:text-base leading-relaxed">
+                  {t.bioDesc2}
+                </p>
+              </div>
 
               <div className="pt-2 grid grid-cols-2 gap-4 border-t border-white/10 text-xs md:text-sm text-cream/80">
                 <div className="flex items-center gap-2">

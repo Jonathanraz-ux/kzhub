@@ -43,6 +43,8 @@ export type TranslationKeys = {
   bioSubtitle: string;
   bioDesc1: string;
   bioDesc2: string;
+  bioLeaderDesc1: string;
+  bioLeaderDesc2: string;
   bioFounderTitle: string;
   bioFounderSub: string;
 
